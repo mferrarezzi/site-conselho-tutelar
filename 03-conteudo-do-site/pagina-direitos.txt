@@ -1,0 +1,25 @@
+titulo: 
+Toda criança tem direitos!
+
+texto: 
+Conheça os direitos fundamentais garantidos pelo ECA e saiba por que eles são tão importantes para o desenvolvimento de crianças e adolescentes.
+
+- Vida e saúde: Cuidado, atendimento médico e alimentação.
+
+- Liberdade e respeito: Dignidade, identidade e proteção.
+
+- Convivência familiar: Afeto, cuidado e vida em comunidade.
+
+- Educação e cultura: Escola, conhecimento e aprendizado.
+
+- Profissionalização: Aprendizagem e preparação profissional.
+
+- Proteção integral: Proteção contra violência e exploração.
+
+
+titulo: 
+O papel do Conselho Tutelar na garantia dos direitos
+
+texto: 
+O Conselho Tutelar é responsável por zelar pelo cumprimento dos direitos das crianças e dos adolescentes. Quando identifica situações de ameaça ou violação desses direitos, o órgão atua aplicando medidas de proteção, orientando os responsáveis e requisitando serviços públicos necessários, como atendimento nas áreas de saúde, educação e assistência social.
+Sua atuação busca garantir que crianças e adolescentes tenham seus direitos respeitados e possam crescer em um ambiente seguro e adequado ao seu desenvolvimento.

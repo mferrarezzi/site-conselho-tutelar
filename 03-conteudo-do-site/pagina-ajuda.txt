@@ -1,0 +1,20 @@
+titulo: Precisa de ajuda?
+
+texto: Estamos aqui para orientar você! Entre em contato conosco pelos canais de atendimento abaixo.
+
+texto: 
+- Atendimento pelo Whatsapp
+Entre em contato diretamente com a conselheira responsável pelo atendimento.
+Whatsapp: (31) 98513-7151
+
+- Telefone do Conselho Tutelar
+Entre em contato com a unidade do Conselho Tutelar
+Telefone: (31) 3277-6655
+
+- E-mail para contato
+Envie sua mensagem ou solicitação de informações
+ct.norte@pbh.gov.br
+
+titulo: Procurando o endereço do Conselho Tutelar?
+
+texto: Rua Pastor Muryllo Cassete, nº 80 (ou 145), Bairro São Bernardo, Belo Horizonte - MG, CEP: 31741-405

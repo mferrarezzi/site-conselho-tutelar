@@ -1,0 +1,1083 @@
+# Translation of Plugins - WP Accessibility - Stable (latest release) in Portuguese (Brazil)
+# This file is distributed under the same license as the Plugins - WP Accessibility - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-10-20 02:16:02+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: pt_BR\n"
+"Project-Id-Version: Plugins - WP Accessibility - Stable (latest release)\n"
+
+#: wp-accessibility.php:872
+msgid "Support request sent. If you don't receive a response within a week, please try the contact form on my website."
+msgstr "Solicitação de suporte enviada. Caso não receba uma resposta em até uma semana, tente usar o formulário de contato disponível no meu site."
+
+#: wp-accessibility-settings.php:581
+msgid "Need help fixing accessibility issues?"
+msgstr "Precisa de ajuda para corrigir problemas de acessibilidade?"
+
+#. translators: %s is the post ID of the image.
+#: templates/longdesc-template.php:28
+msgid "Image Long Description %s"
+msgstr "Descrição longa da imagem %s"
+
+#. Description of the plugin
+#: wp-accessibility.php
+msgid "Adds practical accessibility fixes and tools, including skip links, focus states, image alt checks, and other useful accessibility fixes."
+msgstr "Adiciona correções e ferramentas práticas de acessibilidade, incluindo links de navegação, estados de foco, verificações de texto alternativo de imagens e outras correções úteis de acessibilidade."
+
+#. translators: %1$s is the image, %2$s is the URL to the full schedule.
+#: wp-accessibility.php:126
+msgid "%1$s <span>The biggest WordPress Accessibility event of the year starts October 7th. <a href=\"%2$s\">Check out the full schedule</a>!</span>"
+msgstr "%1$s <span>O maior evento do ano sobre acessibilidade no WordPress começa no dia 7 de outubro. <a href=\"%2$s\">Confira a programação completa</a>!</span>"
+
+#: wp-accessibility.php:122
+msgid "Dismiss forever"
+msgstr "Dispensar para sempre"
+
+#: wp-accessibility.php:121
+msgid "Dismiss for 2026"
+msgstr "Dispensar em 2026"
+
+#: wp-accessibility-settings.php:334
+msgid "Default (1.6×)"
+msgstr "Padrão (1,6×)"
+
+#: wp-accessibility-settings.php:332
+msgid "Font enlargement multiplier"
+msgstr "Multiplicador de aumento da fonte"
+
+#: wp-accessibility-settings.php:45
+msgid "Enable infinite scrolling in the Media Library grid view"
+msgstr "Ativar a rolagem infinita na visualização em grade da biblioteca de mídia"
+
+#: wp-accessibility-admin.php:95
+msgid "Make block boundaries visible on hover"
+msgstr "Tornar visíveis as bordas dos blocos ao passar o mouse"
+
+#: wp-accessibility.php:149
+msgid "Get Help"
+msgstr "Pedir ajuda"
+
+#: wp-accessibility.php:149
+msgid "WP Accessibility - Help"
+msgstr "WP Accessibility - Ajuda"
+
+#: wp-accessibility.php:148
+msgid "Testing & Admin"
+msgstr "Testes e administração"
+
+#: wp-accessibility.php:148
+msgid "WP Accessibility - Admin & Testing"
+msgstr "WP Accessibility - Administração e testes"
+
+#: wp-accessibility.php:147
+msgid "WP Accessibility - Fixes"
+msgstr "WP Accessibility - Correções"
+
+#: wp-accessibility.php:146
+msgid "WP Accessibility - Features"
+msgstr "WP Accessibility - Recursos"
+
+#: wp-accessibility-overlay.php:155
+msgid "Add missing labels to search and comment forms"
+msgstr "Adicionar rótulos ausentes aos formulários de pesquisa e comentários"
+
+#: wp-accessibility-overlay.php:151
+msgid "Ensure that viewport does not restrict zoom"
+msgstr "Garantir que a janela de visualização não restrinja o zoom"
+
+#: wp-accessibility-overlay.php:128
+msgid "Set site language attributes"
+msgstr "Definir atributos de idioma do site"
+
+#: wp-accessibility-overlay.php:112
+msgid "Disable all automated accessibility fixes"
+msgstr "Desativar todas as correções automáticas de acessibilidade"
+
+#: wp-accessibility-overlay.php:94
+msgid "WP Accessibility contains features that remediate potential accessibility violations on your site. Enable these features to fix existing errors. Fixed errors are logged in statistics, when enabled."
+msgstr "O WP Accessibility contém recursos que corrigem possíveis violações de acessibilidade no seu site. Ative esses recursos, para corrigir os erros existentes. Os erros corrigidos são registrados nas estatísticas, quando ativados."
+
+#: wp-accessibility-overlay.php:92
+msgid "WP Accessibility Fixes"
+msgstr "Correções do WP Accessibility"
+
+#: wp-accessibility-admin.php:68 wp-accessibility-settings.php:157
+msgid "WP Accessibility contains many features that enhance the accessibility of your site. Enable these features to improve access for users with disabilities."
+msgstr "O WP Accessibility contém muitos recursos que melhoram a acessibilidade do seu site. Ative esses recursos, para melhorar o acesso de usuários com necessidades especiais."
+
+#: wp-accessibility-admin.php:99
+msgid "Disable embed behavior as default on file block"
+msgstr "Desativar o comportamento de incorporação como padrão no bloco de arquivos"
+
+#: wp-accessibility.php:454
+msgctxt "Commenter email label"
+msgid "Email"
+msgstr "E-mail"
+
+#: wp-accessibility.php:456
+msgctxt "Commenter message label"
+msgid "Comment"
+msgstr "Comentário"
+
+#: wp-accessibility.php:453
+msgctxt "Commenter name label"
+msgid "Name"
+msgstr "Nome"
+
+#: wp-accessibility.php:455
+msgctxt "Commenter website label"
+msgid "Website"
+msgstr "Site"
+
+#: wp-accessibility-overlay.php:163
+msgid "Insert play/pause button on autoplay videos"
+msgstr "Inserir botão reproduzir/pausar nos vídeos com reprodução automática"
+
+#: wp-accessibility-overlay.php:163
+msgid "Only effects videos with <code>autoplay</code> enabled and <code>controls</code> disabled."
+msgstr "Afeta apenas vídeos com <code>autoplay</code> ativado e <code>controls</code> desativado."
+
+#: wp-accessibility.php:607
+msgid "Pause video"
+msgstr "Pausar vídeo"
+
+#: wp-accessibility.php:608
+msgid "Play video"
+msgstr "Reproduzir vídeo"
+
+#: wp-accessibility.php:452
+msgctxt "Search field label"
+msgid "Search"
+msgstr "Pesquisar"
+
+#: wp-accessibility-admin.php:103
+msgid "Allow <code>h1</code> in the headings block"
+msgstr "Permitir <code>h1</code> no bloco de títulos"
+
+#: wp-accessibility-settings.php:455
+msgid "Donate to WP Accessibility"
+msgstr "Doar para o WP Accessibility"
+
+#: wp-accessibility-admin.php:87
+msgid "* Accessibility problems accessing adminbar dropdowns were fixed in WordPress 6.5."
+msgstr "* Problemas de acessibilidade ao acessar os menus suspensos da barra administrativa foram corrigidos no WordPress 6.5."
+
+#: wp-accessibility-admin.php:87
+msgid "Disable top-level adminbar logout link"
+msgstr "Desativar o link “Sair” do nível superior da barra administrativa"
+
+#. translators: link to accessibility content features documentation.
+#: wp-accessibility-settings.php:374
+msgid "Enable <a href=\"%s\">content features to improve site accessibility</a>."
+msgstr "Ative <a href=\"%s\">recursos do conteúdo para melhorar a acessibilidade do site</a>."
+
+#. translators: link to toolbar documentation.
+#: wp-accessibility-settings.php:280
+msgid "Enable a simple <a href=\"%s\">display settings toolbar</a> with high contrast mode and text size enlarging."
+msgstr "Ative uma <a href=\"%s\">barra de ferramentas de configurações de exibição</a> simples, com modo de alto contraste e aumento do tamanho do texto."
+
+#. translators: link to skiplink documentation.
+#: wp-accessibility-settings.php:179
+msgid "If your theme does not have skip links, <a href=\"%s\">review the skiplink documentation</a> and configure them."
+msgstr "Se o seu tema não tiver links de navegação, <a href=\"%s\">consulte a documentação sobre links de navegação</a> e configure-os."
+
+#: wp-accessibility-settings.php:299
+msgid "Include Contrast button"
+msgstr "Incluir botão de contraste"
+
+#: wp-accessibility-settings.php:295
+msgid "Include Font size button"
+msgstr "Incluir botão de tamanho da fonte"
+
+#: wp-accessibility-settings.php:525
+msgid "Learn more about WordPress Accessibility"
+msgstr "Saiba mais sobre a acessibilidade do WordPress"
+
+#: wp-accessibility.php:633
+msgid "Log Out"
+msgstr "Sair"
+
+#. translators: link to accessibility fix documentation.
+#: wp-accessibility-overlay.php:107
+msgid "Settings that <a href=\"%s\">fix potential accessibility issues</a> on your site."
+msgstr "Configurações que <a href=\"%s\">corrigem possíveis problemas de acessibilidade</a> no seu site."
+
+#: wp-accessibility-settings.php:303
+msgid "Test with Grayscale"
+msgstr "Testar com escala de cinza"
+
+#: wp-accessibility-settings.php:535
+msgid "Try the Course"
+msgstr "Experimente o curso"
+
+#. translators: link to linkedin learning course page.
+#: wp-accessibility-settings.php:522
+msgid "Want to learn more about WordPress and Accessibility? Take my <a href=\"%s\">WordPress Accessibility course at LinkedIn Learning</a>!"
+msgstr "Quer saber mais sobre WordPress e acessibilidade? Faça meu <a href=\"%s\">curso sobre acessibilidade do WordPress no LinkedIn Learning</a>!"
+
+#: wp-accessibility-admin.php:114
+msgid "Disabled"
+msgstr "Desativado"
+
+#: wp-accessibility-admin.php:110
+msgid "Statistics Tracking"
+msgstr "Rastreamento de estatísticas"
+
+#: wp-accessibility.php:99
+msgid "Create a new post and add media to observe some WP Accessibility features."
+msgstr "Crie um novo post e adicione uma mídia para observar alguns recursos do WP Accessibility."
+
+#: wp-accessibility.php:100
+msgid "Go to the Themes page and install a theme of your choice, then explore the site. Errors corrected are logged in the console and saved to stats."
+msgstr "Acesse a página “Temas” e instale o tema de sua preferência, depois explore o site. Os erros corrigidos são registrados no console e salvos nas estatísticas."
+
+#: wp-accessibility.php:97
+msgid "Let me give you a few quick things to try out while you're here:"
+msgstr "Quero te dar algumas dicas rápidas para você experimentar enquanto estiver aqui:"
+
+#: wp-accessibility.php:96
+msgid "Thanks for trying out WP Accessibility!"
+msgstr "Obrigado por experimentar o WP Accessibility!"
+
+#: wp-accessibility.php:101
+msgid "Visit the WP Accessibility Stats to view what WP Accessibility did on each page."
+msgstr "Acesse as “Estatísticas de acessibilidade do WP” para ver o que o WP Accessibility fez em cada página."
+
+#: wp-accessibility-stats.php:403
+msgid "View full record"
+msgstr "Ver registro completo"
+
+#: wp-accessibility-stats.php:518
+msgid "No data found"
+msgstr "Nenhum dado encontrado"
+
+#. translators: Number of accessibility issues fixed.
+#: wp-accessibility-stats.php:481 wp-accessibility-stats.php:496
+msgid "%d issue fixed"
+msgid_plural "%d issues fixed"
+msgstr[0] "%d problema corrigido"
+msgstr[1] "%d problemas corrigidos"
+
+#. translators: Action enabled.
+#: wp-accessibility-stats.php:704
+msgid "%s disabled"
+msgstr "%s desativado"
+
+#. translators: Action enabled.
+#: wp-accessibility-stats.php:704
+msgid "%s enabled"
+msgstr "%s ativado"
+
+#. translators: Data expanded; either `alt` or `longdesc`.
+#: wp-accessibility-stats.php:709
+msgid "%s expanded on image."
+msgstr "%s expandido na imagem."
+
+#: wp-accessibility-stats.php:586
+msgid "<code>aria-current</code> was assigned to a link."
+msgstr "<code>aria-current</code> foi atribuído a um link."
+
+#: wp-accessibility-stats.php:578
+msgid "<code>tabindex</code> was added to a fake button."
+msgstr "O atributo <code>tabindex</code> foi adicionado a um botão falso."
+
+#: wp-accessibility-stats.php:577
+msgid "<code>tabindex</code> was removed from a link."
+msgstr "O atributo <code>tabindex</code> foi removido de um link."
+
+#: wp-accessibility-stats.php:579
+msgid "<code>tabindex</code> were removed from links, inputs, and buttons."
+msgstr "Os atributos <code>tabindex</code> foram removidos dos links, campos de entrada e botões."
+
+#: wp-accessibility-stats.php:580
+msgid "<code>target</code> attributes were removed from links."
+msgstr "Os atributos <code>target</code> foram removidos dos links."
+
+#: wp-accessibility-stats.php:583
+msgid "<code>title</code> attributes removed from images."
+msgstr "Os atributos <code>title</code> foram removidos das imagens."
+
+#: wp-accessibility-stats.php:582
+msgid "<code>title</code> attributes removed from inputs and buttons."
+msgstr "Os atributos <code>title</code> foram removidos dos campos de entrada e dos botões."
+
+#: wp-accessibility-stats.php:581
+msgid "<code>title</code> attributes were removed from inputs."
+msgstr "Os atributos <code>title</code> foram removidos dos campos de entrada."
+
+#: wp-accessibility-stats.php:23
+msgid "Accessibility Stats"
+msgstr "Estatísticas de acessibilidade"
+
+#: wp-accessibility-stats.php:24
+msgid "Add New"
+msgstr "Adicionar nova"
+
+#: wp-accessibility-settings.php:588
+msgid "Affiliate Links"
+msgstr "Links de afiliados"
+
+#: wp-accessibility-admin.php:118
+msgid "All Visitors"
+msgstr "Todos os visitantes"
+
+#. translators: 1) image link. 2) date 3) time.
+#. translators: 1) image ID. 2) date 3) time.
+#: wp-accessibility-stats.php:387 wp-accessibility-stats.php:422
+msgid "Alt text expanded on image %1$s on %2$s at %3$s"
+msgstr "Texto alternativo expandido na imagem %1$s em %2$s às %3$s"
+
+#: wp-accessibility-settings.php:585
+msgid "Buy Accessibility Checker"
+msgstr "Comprar o Accessibility Checker"
+
+#: wp-accessibility-stats.php:25
+msgid "Create New"
+msgstr "Criar nova"
+
+#: wp-accessibility-stats.php:26
+msgid "Edit Stats"
+msgstr "Editar estatísticas"
+
+#: wp-accessibility-stats.php:585
+msgid "Explicit <code>label</code> elements added to inputs."
+msgstr "Os elementos <code>label</code> explícitos foram adicionados aos campos de entrada."
+
+#. translators: Date of change.
+#: wp-accessibility-stats.php:718
+msgid "Found issues changed on %s"
+msgstr "Encontrados problemas que foram alterados em %s"
+
+#: wp-accessibility-stats.php:698
+msgid "High Contrast"
+msgstr "Alto contraste"
+
+#. translators: date changed, time changed.
+#: wp-accessibility-stats.php:354
+msgid "High contrast disabled on %1$s at %2$s"
+msgstr "Alto contraste desativado em %1$s às %2$s"
+
+#. translators: date changed, time changed.
+#: wp-accessibility-stats.php:350
+msgid "High contrast enabled on %1$s at %2$s"
+msgstr "Alto contraste ativado em %1$s às %2$s"
+
+#: wp-accessibility-stats.php:584
+msgid "Implicit <code>label</code> elements added to inputs."
+msgstr "Os elementos <code>label</code> implícitos foram adicionados aos campos de entrada."
+
+#: wp-accessibility-stats.php:670
+msgid "Info"
+msgstr "Informações"
+
+#: wp-accessibility-stats.php:698
+msgid "Large Font Size"
+msgstr "Tamanho de fonte grande"
+
+#. translators: date changed, time changed.
+#: wp-accessibility-stats.php:356
+msgid "Large font size disabled on %1$s at %2$s"
+msgstr "Tamanho de fonte grande desativado em %1$s às %2$s"
+
+#. translators: date changed, time changed.
+#: wp-accessibility-stats.php:352
+msgid "Large font size enabled on %1$s at %2$s"
+msgstr "Tamanho de fonte grande ativado em %1$s às %2$s"
+
+#: wp-accessibility-stats.php:669
+msgid "Last Action"
+msgstr "Última ação"
+
+#. translators: 1) image link. 2) date 3) time.
+#: wp-accessibility-stats.php:393 wp-accessibility-stats.php:427
+msgid "Long description expanded on image %1$s on %2$s at %3$s"
+msgstr "Descrição longa expandida na imagem %1$s em %2$s às %3$s"
+
+#: wp-accessibility-stats.php:27
+msgid "New"
+msgstr "Nova"
+
+#: wp-accessibility-stats.php:30
+msgid "No stats found"
+msgstr "Nenhuma estatística encontrada"
+
+#: wp-accessibility-stats.php:31
+msgid "No stats found in trash"
+msgstr "Nenhuma estatística encontrada na lixeira"
+
+#: wp-accessibility-stats.php:297
+msgid "Page Stats"
+msgstr "Estatísticas da página"
+
+#: wp-accessibility-stats.php:685
+msgid "Page View"
+msgstr "Visualização da página"
+
+#: wp-accessibility-stats.php:714
+msgid "Page loaded"
+msgstr "Carregamento da página"
+
+#: wp-accessibility-help.php:70
+msgid "Page statistics are collected when the page is initially viewed, then again if the accessibility values have changed since the last check."
+msgstr "As estatísticas da página são coletadas quando a página é visualizada inicialmente e, novamente, se os valores de acessibilidade tiverem sido alterados desde a última verificação."
+
+#. translators: URL path.
+#: wp-accessibility-stats.php:642
+msgid "Page view: %s"
+msgstr "Visualização da página: %s"
+
+#: wp-accessibility-stats.php:297
+msgid "Pages Viewed"
+msgstr "Páginas visualizadas"
+
+#: wp-accessibility-admin.php:122
+msgid "Site Administrators"
+msgstr "Administradores do site"
+
+#: wp-accessibility-stats.php:587
+msgid "Skiplinks added to the page."
+msgstr "Links de navegação adicionados à página."
+
+#: wp-accessibility-stats.php:668
+msgid "Statistic Type"
+msgstr "Tipo de estatística"
+
+#: wp-accessibility-stats.php:22
+msgid "Stats"
+msgstr "Estatísticas"
+
+#: wp-accessibility-stats.php:64
+msgid "Stats Types"
+msgstr "Tipos de estatísticas"
+
+#: wp-accessibility-stats.php:590
+msgid "The language direction was set."
+msgstr "A direção do idioma foi definida."
+
+#: wp-accessibility-stats.php:591
+msgid "The language of the page was set."
+msgstr "O idioma da página foi definido."
+
+#: wp-accessibility-stats.php:589
+msgid "The scalability of the viewport was fixed."
+msgstr "O dimensionamento da janela de visualização foi corrigido."
+
+#: wp-accessibility-stats.php:588
+msgid "The viewport maximum scale was fixed."
+msgstr "A escala máxima da janela de visualização foi corrigida."
+
+#: wp-accessibility-stats.php:562
+msgid "Unknown browser"
+msgstr "Navegador desconhecido"
+
+#: wp-accessibility-settings.php:582
+msgid "Use coupon code <code>WPAccessibility</code> for 20% off <strong>Accessibility Checker Pro</strong> at <a href=\"https://equalizedigital.com/?ref=joedolson&discount=WPAccessibility&campaign=wpaccessibility\" aria-describedby=\"wpa-affiliate-notice\">Equalize Digital</a>!"
+msgstr "Use o código de cupom <code>WPAccessibility</code> para receber 20% de desconto no <strong>Accessibility Checker Pro</strong> na <a href=\"https://equalizedigital.com/?ref=joedolson&discount=WPAccessibility&campaign=wpaccessibility\" aria-describedby=\"wpa-affiliate-notice\">Equalize Digital</a>!"
+
+#. translators: Post ID.
+#: wp-accessibility-stats.php:334
+msgid "User %s"
+msgstr "Usuário %s"
+
+#: wp-accessibility-stats.php:685
+msgid "User Action"
+msgstr "Ação do usuário"
+
+#: wp-accessibility-stats.php:299
+msgid "User Actions"
+msgstr "Ações do usuário"
+
+#: wp-accessibility-stats.php:299
+msgid "User Stats"
+msgstr "Estatísticas do usuário"
+
+#: wp-accessibility-help.php:69
+msgid "User statistics (toolbar actions) collected by WP Accessibility are tracked using browser fingerprinting, and no identifiable information is stored at any time."
+msgstr "As estatísticas do usuário (ações da barra de ferramentas) coletadas pelo WP Accessibility são rastreadas usando impressões digitais do navegador, e nenhuma informação identificável é armazenada em nenhum momento."
+
+#. translators: Post ID.
+#: wp-accessibility-stats.php:639
+msgid "User: %d"
+msgstr "Usuário: %d"
+
+#: wp-accessibility-stats.php:28
+msgid "View"
+msgstr "Ver"
+
+#. translators: path stats are related to.
+#: wp-accessibility-stats.php:328
+msgid "View: %s"
+msgstr "Ver: %s"
+
+#: wp-accessibility-stats.php:739
+msgid "WP Accessibility Statistics"
+msgstr "Estatísticas de acessibilidade do WP"
+
+#: wp-accessibility-stats.php:253
+msgid "WP Accessibility Stats"
+msgstr "Estatísticas de acessibilidade do WP"
+
+#: wp-accessibility-stats.php:21
+msgid "WP Accessibility Stats Record"
+msgstr "Registro de estatísticas do WP Accessibility"
+
+#: wp-accessibility-stats.php:264
+msgid "WP Accessibility tracks accessibility changes it makes to your site, and records when visitors change font size and high contrast options. No personally identifying data is stored."
+msgstr "O WP Accessibility rastreia as alterações de acessibilidade feitas no seu site, e registra quando os visitantes alteram o tamanho da fonte e as opções de alto contraste. Nenhum dado de identificação pessoal é armazenado."
+
+#: wp-accessibility-alt.php:240
+msgid "Caption and alt text are the same"
+msgstr "A legenda e o texto alternativo são iguais"
+
+#: wp-accessibility-alt.php:234
+msgid "Long alt text"
+msgstr "Texto alternativo longo"
+
+#: wp-accessibility-alt.php:243
+msgid "Missing alt text"
+msgstr "Texto alternativo ausente"
+
+#: wp-accessibility-alt.php:237
+msgid "Suspicious alt text"
+msgstr "Texto alternativo suspeito"
+
+#: wp-accessibility-settings.php:573
+msgid "Affiliate Link"
+msgstr "Link de afiliado"
+
+#: wp-accessibility-settings.php:556
+msgid "Finding Accessibility Checker useful? Go Pro for more advanced accessibility testing options!"
+msgstr "Acha o Accessibility Checker útil? Adquira a versão Pro para ter acesso a opções mais avançadas de testes de acessibilidade!"
+
+#: wp-accessibility-settings.php:570
+msgid "Get Accessibility Checker"
+msgstr "Adquirir o Accessibility Checker"
+
+#: wp-accessibility-settings.php:451
+msgid "If you find WP Accessibility useful, please <a href='https://wordpress.org/plugins/wp-accessibility/'>rate it five stars</a> or <a href='https://translate.wordpress.org/projects/wp-plugins/wp-accessibility'>help with translation</a>."
+msgstr "Se você achar o WP Accessibility útil, <a href='https://wordpress.org/plugins/wp-accessibility/'>classifique-o com cinco estrelas</a> ou <a href='https://translate.wordpress.org/projects/wp-plugins/wp-accessibility'>ajude com a tradução</a>."
+
+#: wp-accessibility-settings.php:559
+msgid "Ready to fix your site?"
+msgstr "Pronto para corrigir seu site?"
+
+#: wp-accessibility-settings.php:556
+msgid "Try Accessibility Checker by Equalize Digital - fast and efficient accessibility testing for your site!"
+msgstr "Experimente o Accessibility Checker da Equalize Digital: testes de acessibilidade rápidos e eficientes para o seu site!"
+
+#: wp-accessibility-settings.php:568
+msgid "Use coupon code <code>WPAccessibility</code> for 20% off!"
+msgstr "Use o código de cupom <code>WPAccessibility</code> para receber 20% de desconto!"
+
+#: wp-accessibility-settings.php:393
+msgid "Add toggle to view image <code>alt</code> text in comments and post content."
+msgstr "Adicionar alternância para visualizar o texto <code>alt</code> da imagem nos comentários e no conteúdo do post."
+
+#: wp-accessibility-settings.php:369
+msgid "Accessibility Features"
+msgstr "Recursos de acessibilidade"
+
+#: wp-accessibility-settings.php:103
+msgid "Accessibility Features Updated"
+msgstr "Recursos de acessibilidade atualizados"
+
+#: wp-accessibility-overlay.php:101 wp-accessibility.php:147
+msgid "Accessibility Fixes"
+msgstr "Correções de acessibilidade"
+
+#: wp-accessibility-admin.php:45
+msgid "Accessibility Tools Updated"
+msgstr "Ferramentas de acessibilidade atualizadas"
+
+#: wp-accessibility.php:1074
+msgid "Content Summary"
+msgstr "Resumo do conteúdo"
+
+#: wp-accessibility-overlay.php:42 wp-accessibility-overlay.php:124
+msgid "Continue Reading"
+msgstr "Continuar lendo"
+
+#: wp-accessibility-overlay.php:123
+msgid "Continue reading prefix text"
+msgstr "Texto do prefixo de continuar lendo"
+
+#: wp-accessibility-settings.php:287
+msgid "Enable Accessibility toolbar"
+msgstr "Ativar barra de ferramentas de acessibilidade"
+
+#: wp-accessibility-settings.php:396
+msgid "Enable Content Summaries"
+msgstr "Ativar resumos de conteúdo"
+
+#: wp-accessibility-overlay.php:167
+msgid "Excludes links inside <code>nav</code> elements."
+msgstr "Exclui links dentro de elementos <code>nav</code>."
+
+#: wp-accessibility-overlay.php:143
+msgid "Force search error on empty search submission"
+msgstr "Forçar erro de pesquisa ao enviar uma pesquisa vazia"
+
+#: wp-accessibility-settings.php:197 wp-accessibility-settings.php:201
+#: wp-accessibility-settings.php:307
+msgid "ID attribute starting with <code>#</code>"
+msgstr "Atributo ID começando com <code>#</code>"
+
+#: wp-accessibility-alt.php:64
+msgid "Long <code>alt</code> text"
+msgstr "Texto <code>alt</code> longo"
+
+#: wp-accessibility-overlay.php:139
+msgid "Prevent links from opening in new windows"
+msgstr "Impedir que os links sejam abertos em novas janelas"
+
+#: wp-accessibility.php:1090
+msgid "Provide a simplified summary to aid comprehension of complex content."
+msgstr "Forneça um resumo simplificado para facilitar a compreensão de conteúdos complexos."
+
+#: wp-accessibility.php:1088
+msgid "Simple Content Summary"
+msgstr "Resumo simples do conteúdo"
+
+#: wp-accessibility-settings.php:196
+msgid "Skip to Content link target"
+msgstr "Destino do link “Acessar o conteúdo”"
+
+#: wp-accessibility-settings.php:200
+msgid "Skip to Navigation link target"
+msgstr "Destino do link “Acessar a navegação”"
+
+#: wp-accessibility-settings.php:253
+msgid "Styles for Skiplinks"
+msgstr "Estilos de links de navegação"
+
+#: wp-accessibility.php:1028
+msgid "Summary"
+msgstr "Resumo"
+
+#: wp-accessibility-admin.php:75
+msgid "Testing & Admin Experience"
+msgstr "Experiência em testes e administração"
+
+#: wp-accessibility-admin.php:78
+msgid "These change the admin experience or help with testing."
+msgstr "Alteram a experiência do administrador ou ajudam nos testes."
+
+#: wp-accessibility-settings.php:306
+msgid "Toolbar location (optional)"
+msgstr "Localização da barra de ferramentas (opcional)"
+
+#: wp-accessibility-settings.php:422
+msgid "Update Accessibility Features"
+msgstr "Atualizar recursos de acessibilidade"
+
+#: wp-accessibility-admin.php:130
+msgid "Update Accessibility Tools"
+msgstr "Atualizar ferramentas de acessibilidade"
+
+#: wp-accessibility-settings.php:245
+msgid "Use default Skiplink CSS"
+msgstr "Usar CSS padrão para links de navegação"
+
+#: wp-accessibility-help.php:22
+msgid "WP Accessibility Help"
+msgstr "Ajuda do WP Accessibility"
+
+#: wp-accessibility-overlay.php:143
+msgid "Your theme must have a search.php template"
+msgstr "Seu tema precisa ter um modelo search.php"
+
+#: wp-accessibility-help.php:48
+msgid "Custom high-contrast styles go in <code>a11y-contrast.css</code> in your Theme's stylesheet directory."
+msgstr "Os estilos personalizados de alto contraste devem ser inseridos em <code>a11y-contrast.css</code> no diretório de folhas de estilo do seu tema."
+
+#: wp-accessibility-help.php:44
+msgid "Customization"
+msgstr "Personalização"
+
+#: wp-accessibility-settings.php:382 wp-accessibility.php:810
+msgid "None"
+msgstr "Nenhum"
+
+#: wp-accessibility-help.php:54
+msgid "Set a custom long description template by adding <code>longdesc-template.php</code> to your theme directory."
+msgstr "Defina um modelo de descrição longa personalizado, adicionando <code>longdesc-template.php</code> ao diretório do seu tema."
+
+#: wp-accessibility-help.php:51
+msgid "Set custom styles for large print using the body class <code>.fontsize</code> in your theme styles or the customizer."
+msgstr "Defina estilos personalizados para letras grandes, usando a classe do corpo <code>.fontsize</code> nos estilos do seu tema ou no personalizador."
+
+#: wp-accessibility-settings.php:499
+msgid "You're using a theme reviewed as <code>accessibility-ready</code> by the WordPress theme review team. Some options have been disabled in WP Accessibility."
+msgstr "Você está usando um tema avaliado como <code>accessibility-ready</code> pela equipe de revisão de temas do WordPress. Algumas opções foram desativadas no WP Accessibility."
+
+#: wp-accessibility-admin.php:83
+msgid "* May cause slow searches on large media libraries."
+msgstr "* Pode causar lentidão nas pesquisas em grandes bibliotecas de mídia."
+
+#: wp-accessibility-admin.php:83
+msgid "Include alt attribute in media library searches"
+msgstr "Incluir o atributo alt nas pesquisas da biblioteca de mídia"
+
+#: wp-accessibility-admin.php:91
+msgid "Disable fullscreen block editor by default"
+msgstr "Desativar o editor de blocos em tela cheia por padrão"
+
+#: wp-accessibility-alt.php:60
+msgid "Invalid <code>alt</code>"
+msgstr "<code>alt</code> inválido"
+
+#: wp-accessibility-alt.php:62
+msgid "Suspicious <code>alt</code>"
+msgstr "<code>alt</code> suspeito"
+
+#: wp-accessibility-longdesc.php:213
+msgid "Has Long Description"
+msgstr "Tem descrição longa"
+
+#: wp-accessibility.php:613
+msgid "Long Description"
+msgstr "Descrição longa"
+
+#: wp-accessibility-help.php:65
+msgid "Cookies"
+msgstr "Cookies"
+
+#: wp-accessibility-help.php:62
+msgid "Privacy"
+msgstr "Privacidade"
+
+#: wp-accessibility-help.php:67
+msgid "Information collected by WP Accessibility"
+msgstr "Informações coletadas pelo WP Accessibility"
+
+#: wp-accessibility.php:869
+msgid "Please describe your problem."
+msgstr "Descreva seu problema."
+
+#: wp-accessibility-help.php:66
+msgid "The accessibility toolbar sets cookies to maintain awareness of the user's selected accessibility options. If the toolbar is not in use, WP Accessibility does not set any cookies."
+msgstr "A barra de ferramentas de acessibilidade define cookies para lembrar as opções de acessibilidade selecionadas pelo usuário. Se a barra de ferramentas não estiver em uso, o WP Accessibility não define nenhum cookie."
+
+#: wp-accessibility-help.php:68
+msgid "WP Accessibility does not collect any personally identifying information about users or visitors."
+msgstr "O WP Accessibility não coleta nenhuma informação de identificação pessoal sobre usuários ou visitantes."
+
+#. Translators: Contrast ratio, foreground Hex color, background Hex color.
+#: wp-accessibility-admin.php:154
+msgid "Luminosity Contrast Ratio for %2$s and %3$s is %1$s (Threshold: greater than 7:1 for AAA, 4.5:1 for AA)"
+msgstr "A proporção de contraste da luminosidade entre %2$s e %3$s é de %1$s (Limite: maior que 7:1 para AAA, 4,5:1 para AA)"
+
+#: wp-accessibility-settings.php:303
+msgid "Grayscale is intended for testing, and will appear only for logged-in administrators"
+msgstr "A escala de cinza é destinada a testes e aparecerá apenas para administradores conectados"
+
+#: wp-accessibility-settings.php:389
+msgid "Support <code>longdesc</code> on featured images"
+msgstr "Compatível com o atributo <code>longdesc</code> em imagens destacadas"
+
+#: wp-accessibility.php:447
+msgid "Skip links"
+msgstr "Links de navegação"
+
+#: wp-accessibility-settings.php:356
+msgid "Hide toolbar on small screens."
+msgstr "Ocultar barra de ferramentas em telas pequenas."
+
+#: wp-accessibility-settings.php:134
+msgid "Toolbar Settings Updated"
+msgstr "Configurações da barra de ferramentas atualizadas"
+
+#: wp-accessibility-settings.php:364
+msgid "Update Toolbar Settings"
+msgstr "Atualizar configurações da barra de ferramentas"
+
+#. Translators: URL to donate.
+#: wp-accessibility-help.php:35
+msgid "Please, consider <a href=\"%s\">making a donation</a> to support WP Accessibility!"
+msgstr "Considere a possibilidade de <a href=\"%s\">fazer uma doação</a> para manter o WP Accessibility!"
+
+#: wp-accessibility-settings.php:352
+msgid "Place toolbar on opposite side of screen."
+msgstr "Posicione a barra de ferramentas no lado oposto da tela."
+
+#. Author of the plugin
+#: wp-accessibility.php
+msgid "Joe Dolson"
+msgstr "Joe Dolson"
+
+#: wp-accessibility-alt.php:181
+msgid "All images must either have an alt attribute or be declared as decorative."
+msgstr "Todas as imagens precisam ter um atributo alt ou ser declaradas como decorativas."
+
+#. Plugin Name of the plugin
+#: wp-accessibility.php wp-accessibility.php:146
+msgid "WP Accessibility"
+msgstr "WP Accessibility"
+
+#. Author URI of the plugin
+#: wp-accessibility.php
+msgid "https://www.joedolson.com/"
+msgstr "https://www.joedolson.com/"
+
+#. Plugin URI of the plugin
+#: wp-accessibility.php
+msgid "https://www.joedolson.com/wp-accessibility/"
+msgstr "https://www.joedolson.com/wp-accessibility/"
+
+#: wp-accessibility-alt.php:70
+msgid "N/A"
+msgstr "N/D"
+
+#: wp-accessibility.php:883
+msgid "From:"
+msgstr "De:"
+
+#: wp-accessibility-alt.php:26
+msgid "Accessibility"
+msgstr "Acessibilidade"
+
+#: wp-accessibility-alt.php:55
+msgid "Add <code>alt</code> text"
+msgstr "Adicionar texto <code>alt</code>"
+
+#: wp-accessibility-alt.php:58 wp-accessibility-alt.php:178
+msgid "Decorative"
+msgstr "Decorativo"
+
+#: wp-accessibility-alt.php:66
+msgid "Has <code>alt</code>"
+msgstr "Tem <code>alt</code>"
+
+#: wp-accessibility.php:889
+msgid "Send Support Request"
+msgstr "Enviar solicitação de suporte"
+
+#: wp-accessibility.php:886
+msgid "Support Request:"
+msgstr "Solicitação de suporte:"
+
+#: wp-accessibility.php:891
+msgid "The following additional information will be sent with your support request:"
+msgstr "As seguintes informações adicionais serão enviadas com sua solicitação de suporte:"
+
+#: wp-accessibility-help.php:57
+msgid "The <a href=\"#wpa_widget_toolbar\">shortcode for the Accessibility toolbar</a> is <code>[wpa_toolbar]</code>"
+msgstr "O <a href=\"#wpa_widget_toolbar\">shortcode para a barra de ferramentas de acessibilidade</a> é <code>[wpa_toolbar]</code>"
+
+#: wp-accessibility-settings.php:481
+msgid "Accessibility References"
+msgstr "Referências de acessibilidade"
+
+#: wp-accessibility-admin.php:202
+msgid "Check Color Contrast"
+msgstr "Verificar contraste das cores"
+
+#: wp-accessibility-help.php:28
+msgid "Get Plug-in Support"
+msgstr "Receber suporte do plugin"
+
+#. Translators: URL to read about the accessibility ready tag requirements.
+#: wp-accessibility-settings.php:504
+msgid "Read more about the <a href=\"%s\">WordPress accessibility-ready tag</a>"
+msgstr "Saiba mais sobre a <a href=\"%s\">tag de acessibilidade do WordPress</a>"
+
+#: wp-accessibility-settings.php:445
+msgid "Support this Plugin"
+msgstr "Apoiar este plugin"
+
+#: wp-accessibility-settings.php:495
+msgid "Your Theme"
+msgstr "Seu tema"
+
+#: wp-accessibility-settings.php:315
+msgid "Default size"
+msgstr "Tamanho padrão"
+
+#: wp-accessibility-admin.php:167
+msgid "Test another set of colors"
+msgstr "Teste outro conjunto de cores"
+
+#: wp-accessibility-admin.php:183
+msgid "Test of relative luminosity"
+msgstr "Teste de luminosidade relativa"
+
+#: wp-accessibility-settings.php:313
+msgid "Toolbar font size"
+msgstr "Tamanho da fonte da barra de ferramentas"
+
+#: wp-accessibility-overlay.php:171
+msgid "Add outline to elements on keyboard focus"
+msgstr "Adicionar contorno aos elementos ao receber foco pelo teclado"
+
+#: wp-accessibility-admin.php:192
+msgid "Background color"
+msgstr "Cor de fundo"
+
+#: wp-accessibility-admin.php:135
+msgid "Color Contrast Tester"
+msgstr "Testador de contraste de cores"
+
+#: wp-accessibility-admin.php:107
+msgid "Enable diagnostic CSS"
+msgstr "Ativar diagnóstico de CSS"
+
+#: wp-accessibility-admin.php:187
+msgid "Foreground color"
+msgstr "Cor do 1º plano"
+
+#: wp-accessibility-settings.php:348
+msgid "Support Accessibility toolbar as shortcode or widget"
+msgstr "Compatível com a barra de ferramentas de acessibilidade como shortcode ou widget"
+
+#: wp-accessibility-admin.php:165
+msgid "The colors compared <strong>do not pass</strong> the relative luminosity test."
+msgstr "A comparação das cores <strong>não foi aprovada</strong> no teste de luminosidade relativa."
+
+#: wp-accessibility-admin.php:159
+msgid "The colors compared <strong>pass</strong> the relative luminosity test at level AA."
+msgstr "A comparação das cores <strong>foi aprovada</strong> no teste de luminosidade relativa no nível AA."
+
+#: wp-accessibility-admin.php:156
+msgid "The colors compared <strong>pass</strong> the relative luminosity test at level AAA."
+msgstr "A comparação das cores <strong>foi aprovada</strong> no teste de luminosidade relativa no nível AAA."
+
+#: wp-accessibility-admin.php:162
+msgid "The colors compared pass the relative luminosity test <strong>only when used in large print</strong> situations (greater than 18pt (24px) text or 14pt (18.66px) bold text.)"
+msgstr "A comparação das cores foi aprovada no teste de luminosidade relativa <strong>apenas quando usada em situações de letras grandes</strong> (texto maior que 18pt (24px) ou 14pt (18,66px) em negrito)."
+
+#: wp-accessibility-overlay.php:178
+msgid "Update Miscellaneous Settings"
+msgstr "Atualizar configurações diversas"
+
+#: wp-accessibility-overlay.php:133
+msgid "<strong>Three disabled features:</strong> Site language, continue reading text and standard form labels are provided in your <code>accessibility-ready</code> theme."
+msgstr "<strong>Três recursos desativados:</strong> Idioma do site, texto de continuar lendo e rótulos de formulário padrão estão disponíveis no seu tema <code>accessibility-ready</code>."
+
+#: wp-accessibility-overlay.php:120
+msgid "Add post title to \"more\" links."
+msgstr "Adicionar título do post aos links “mais”."
+
+#: wp-accessibility-settings.php:384
+msgid "Button trigger to overlay image"
+msgstr "Botão para acionar a sobreposição da imagem"
+
+#: wp-accessibility-overlay.php:167
+msgid "Force underline on links"
+msgstr "Forçar sublinhado nos links"
+
+#: wp-accessibility-settings.php:383
+msgid "Link to description"
+msgstr "Link para a descrição"
+
+#: wp-accessibility-settings.php:380
+msgid "Long Description UI"
+msgstr "Interface de descrição longa"
+
+#: wp-accessibility-overlay.php:147
+msgid "Remove tabindex from focusable elements"
+msgstr "Remover o atributo tabindex de elementos que podem receber foco"
+
+#: wp-accessibility-settings.php:164
+msgid "Add Skiplinks"
+msgstr "Adicionar links de navegação"
+
+#: wp-accessibility-settings.php:233
+msgid "Add your own link (link or container ID)"
+msgstr "Adicione seu próprio link (link ou ID do contêiner)"
+
+#: wp-accessibility-settings.php:186
+msgid "Configure Skiplinks"
+msgstr "Configurar links de navegação"
+
+#: wp-accessibility-settings.php:189
+msgid "Enable Skiplinks"
+msgstr "Ativar links de navegação"
+
+#: wp-accessibility-settings.php:237
+msgid "Link text for your link"
+msgstr "Texto do link para o seu link"
+
+#: wp-accessibility-settings.php:216
+msgid "Site Map link target (URL for your site map)"
+msgstr "Destino do link do mapa do site (URL do seu mapa do site)"
+
+#: wp-accessibility-settings.php:193
+msgid "Skiplinks always visible"
+msgstr "Links de navegação sempre visíveis"
+
+#: wp-accessibility-settings.php:267
+msgid "Update Skiplink Settings"
+msgstr "Atualizar configurações de links de navegação"
+
+#: wp-accessibility-settings.php:171
+msgid "Your <code>accessibility-ready</code> theme has skip links built in."
+msgstr "Seu tema <code>accessibility-ready</code> tem links de navegação incorporados."
+
+#: wp-accessibility-overlay.php:71
+msgid "Miscellaneous Accessibility Settings Updated"
+msgstr "Configurações diversas de acessibilidade atualizadas"
+
+#: wp-accessibility-settings.php:84
+msgid "Skiplinks Settings Updated"
+msgstr "Configurações dos links de navegação atualizadas"
+
+#: wp-accessibility-settings.php:81
+msgid "WP Accessibility does not provide any styles for visible skiplinks. You can still set the look of the links using the textareas provided, but all other layout must be assigned in your theme."
+msgstr "O WP Accessibility não fornece estilos para links de navegação visíveis. Você ainda pode definir a aparência dos links usando as áreas de texto fornecidas, mas todo o restante do layout precisa ser atribuído no seu tema."
+
+#: wp-accessibility-overlay.php:159
+msgid "Remove title attributes"
+msgstr "Remover atributos de título"
+
+#: wp-accessibility-admin.php:66 wp-accessibility-settings.php:155
+msgid "WP Accessibility Features"
+msgstr "Recursos do WP Accessibility"
+
+#: wp-accessibility.php:444
+msgid "Site map"
+msgstr "Mapa do site"
+
+#: wp-accessibility.php:443
+msgid "Skip to navigation"
+msgstr "Acessar a navegação"
+
+#: wp-accessibility.php:442
+msgid "Skip to Content"
+msgstr "Acessar o conteúdo"
+
+#: wp-accessibility-toolbar.php:150 wp-accessibility-toolbar.php:202
+msgid "Toggle Font size"
+msgstr "Alternar tamanho da fonte"
+
+#: wp-accessibility-toolbar.php:149 wp-accessibility-toolbar.php:201
+msgid "Toggle Grayscale"
+msgstr "Alternar escala de cinza"
+
+#: wp-accessibility-toolbar.php:148 wp-accessibility-toolbar.php:200
+msgid "Toggle High Contrast"
+msgstr "Alternar alto contraste"
+
+#: class-wp-accessibility-toolbar.php:33 wp-accessibility-settings.php:275
+msgid "Accessibility Toolbar"
+msgstr "Barra de ferramentas de acessibilidade"
+
+#: class-wp-accessibility-toolbar.php:66
+msgid "Title:"
+msgstr "Titulo:"
+
+#: wp-accessibility.php:219
+msgid "Accessibility Settings"
+msgstr "Configurações de acessibilidade"
+
+#: templates/longdesc-template.php:48
+msgid "Return to article."
+msgstr "Voltar ao artigo."
+
+#: wp-accessibility-stats.php:29
+msgid "Search"
+msgstr "Pesquisar"

@@ -1,0 +1,86 @@
+titulo: Perguntas frequentes
+
+texto: Tire suas dúvidas sobre o Conselho Tutelar, seus serviços e os direitos de crianças e adolescentes.
+
+titulo: Sobre o Conselho Tutelar
+
+texto: O que é o Conselho Tutelar? É um órgão público municipal, integrante da administração pública local, mas possui autonomia no exercício de suas atribuições.
+
+Quem trabalha no Conselho Tutelar? O órgão é composto por cinco membros titulares, escolhidos pela população local para um mandato de quatro anos, conforme o ECA.
+
+
+titulo: Atendimento e funcionamento
+
+texto: 
+- Quem pode procurar o Conselho Tutelar?
+Qualquer pessoa pode procurar o Conselho Tutelar para comunicar situações que envolvam ameaças ou violações dos direitos de crianças e adolescentes.
+
+- O atendimento do Conselho Tutelar é gratuito?
+Sim. O atendimento prestado pelo Conselho Tutelar é totalmente gratuito.
+
+- Como funciona o horário de atendimento do Conselho Tutelar
+O horário de funcionamento do Conselho Tutelar é estabelecido pela legislação de cada município. Geralmente, as unidades realizam atendimento presencial de segunda a sexta-feira, durante o horário comercial. Para garantir a proteção de crianças e adolescentes em situações urgentes, também existe um sistema de plantão, que funciona aos sábados, domingos e feriados. Centralizado, na Rua Rio de Janeiro, 1.187, 8º andar, Centro, Belo Horizonte no horário de 18:00 as 07:00. Os horários, telefones e locais de atendimento podem variar de acordo com o município. Por isso, recomenda-se consultar os canais oficiais do Conselho Tutelar da sua região.
+
+- Preciso agendar um horário para ser atendido?
+Depende da organização do Conselho Tutelar do município. Situações urgentes devem ser comunicadas imediatamente pelos canais de atendimento disponíveis.
+
+- Posso procurar o Conselho Tutelar mesmo não sendo responsável pela criança?
+Sim. Qualquer cidadão pode comunicar situações de risco ou violação de direitos, mesmo não sendo familiar ou responsável pela criança ou adolescente.
+
+- O Conselho Tutelar atende somente crianças?
+Não. O Conselho Tutelar atende crianças e adolescentes, considerando as definições do ECA: crianças são pessoas com até 12 anos incompletos, e adolescentes são aquelas entre 12 e 18 anos.
+
+
+titulo: Canais de ajuda
+
+texto: 
+
+- Como entrar em contato com o Conselho Tutelar da minha cidade?
+A população pode consultar o endereço, telefone e demais canais de atendimento disponibilizados pelo Conselho Tutelar do município.
+
+- O que é o Disque 100?
+É um serviço nacional gratuito de recebimento de denúncias de violações de direitos humanos, incluindo situações envolvendo crianças e adolescentes.
+
+- O que devo fazer se uma criança estiver em perigo imediato?
+Em situações de emergência ou perigo imediato, procure a Polícia Militar pelo telefone 190. Também é importante comunicar o Conselho Tutelar para que sejam adotadas as providências cabíveis.
+
+
+titulo: Denúncias e proteção
+
+texto: 
+
+- Em quais situações devo procurar o Conselho Tutelar?
+Em casos de violência física ou psicológica, negligência, abandono, exploração, abuso, evasão escolar associada à violação de direitos e outras situações de ameaça ou violação dos direitos da criança e do adolescente.
+
+- Como posso fazer uma denúncia ao Conselho Tutelar?
+A comunicação pode ser realizada presencialmente, por telefone ou por outros canais disponibilizados pelo Conselho Tutelar local.
+
+- Posso fazer uma denúncia anonimamente?
+É possível comunicar situações de violação de direitos sem se identificar, dependendo do canal utilizado. O Disque 100, por exemplo, permite denúncias anônimas.
+
+- O que acontece depois que uma denúncia é realizada?
+O Conselho Tutelar analisa a situação, verifica os fatos dentro de suas atribuições e, quando necessário, aplica medidas de proteção e encaminha o caso aos serviços responsáveis.
+
+- O Conselho Tutelar mantém o sigilo das informações?
+As informações relacionadas aos atendimentos devem ser tratadas com responsabilidade, preservando a privacidade e a identidade das crianças, adolescentes e envolvidos, conforme a legislação.
+
+
+titulo: Direitos e responsabilidades
+
+texto: 
+
+- O Conselho Tutelar pode retirar uma criança dos pais?
+O Conselho Tutelar não possui poder para determinar o afastamento de uma criança ou adolescente do convívio familiar como decisão própria. O afastamento é uma medida de competência judicial, ressalvadas situações excepcionais previstas em lei, que exigem comunicação imediata à autoridade judiciária.
+
+- O Conselho Tutelar pode obrigar uma criança a frequentar a escola?
+O Conselho Tutelar pode aplicar medidas de proteção, orientar os responsáveis e requisitar serviços públicos para garantir o direito à educação.
+
+- O Conselho Tutelar pode interferir na educação familiar?
+O Conselho Tutelar pode intervir quando identifica ameaças ou violações dos direitos da criança e do adolescente, sempre dentro das atribuições estabelecidas pelo ECA
+
+- O Conselho Tutelar pode aplicar multas ou prender responsáveis?
+Não. O Conselho Tutelar não possui função policial ou judicial e não pode prender pessoas. Sua atuação envolve medidas de proteção, orientações e encaminhamentos previstos em lei.
+
+- O Conselho Tutelar substitui a Polícia ou o Poder Judiciário?
+Não. Cada órgão possui atribuições específicas. O Conselho Tutelar atua na proteção dos direitos, podendo encaminhar situações às autoridades competentes quando necessário.
+

@@ -1,0 +1,32 @@
+Anotações da Prototipação de Alta Fidelidade
+
+Objetivo:
+Desenvolver uma versão mais próxima do site final, com cores, tipografia, imagens, botões, menus e organização visual dos conteúdos.
+
+Elementos aplicados:
+- Cores e identidade visual
+- Tipografia
+- Ícones
+- Imagens
+- Botões
+- Menu de navegação
+- Páginas do site
+- Espaços para textos e informações
+
+Páginas desenvolvidas:
+- Página inicial
+- Sobre o Conselho Tutelar
+- Direitos de crianças e adolescentes
+- Perguntas frequentes
+- Pagina de contato
+- Pagina de ajuda
+
+Ajustes realizados:
+- Organização dos menus
+- Ajuste no tamanho e posição dos botões
+- Melhoria na legibilidade dos textos
+- Ajuste no espaçamento entre os elementos
+- Organização das informações por seções
+
+Validação:
+O protótipo foi apresentado à conselheira do Conselho Tutelar para análise da estrutura, dos conteúdos e da navegação.

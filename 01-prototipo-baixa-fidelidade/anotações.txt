@@ -1,0 +1,27 @@
+Anotações da Prototipação de Baixa Fidelidade
+
+Objetivo:
+Organizar a estrutura inicial do site do Conselho Tutelar, definindo as principais páginas, menus, conteúdos e fluxo de navegação.
+
+Páginas planejadas:
+- Página inicial
+- Sobre o Conselho Tutelar
+- Direitos de crianças e adolescentes
+- Perguntas frequentes
+- Pagina de contato
+- Pagina de ajuda
+
+Elementos considerados:
+- Menu de navegação
+- Títulos e textos
+- Botões de acesso rápido
+- Espaços para imagens
+- Informações de contato
+
+Decisões tomadas:
+- O menu foi organizado de forma simples para facilitar a navegação.
+- Foram criadas páginas específicas para orientações e direitos.
+- Foi definido um espaço para informações de contato e atendimento.
+
+Observações:
+O protótipo foi elaborado de forma simples, sem foco no visual final, para validar a estrutura e a organização das informações.

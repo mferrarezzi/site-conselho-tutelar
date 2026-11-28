@@ -1,0 +1,16 @@
+titulo: Entre em contato
+
+titulo: Nome Completo
+texto: Digite seu nome completo
+
+titulo: Telefone:
+texto: Digite seu telefone
+
+titulo: Email
+texto: Digite seu email
+
+titulo: Mensagem
+texto: Digite sua mensagem
+
+
+botão: enviar mensagem
