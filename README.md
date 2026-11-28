@@ -1,4 +1,4 @@
-# Site do Conselho Tutelar
+# Site sobre o Conselho Tutelar
 
 Projeto acadêmico de extensão para o desenvolvimento de um site informativo sobre o Conselho Tutelar.
 
